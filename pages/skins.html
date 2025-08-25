@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Skins</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/core.css" />
+    <link rel="stylesheet" href="../css/skins.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <div class="container">
+          <div class="inner_header">
+            <a href="../index.html" class="logo">
+              <div class="logotype">
+                <img src="/img/logo.webp" alt="Fortnite Demo Logo" />
+              </div>
+            </a>
+            <ul class="menu">
+              <li class="menu_link">
+                <a href="../pages/skins.html">Скины</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/lessons.html">Оружия</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/map.html">Карты</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/news.html">Новости</a>
+              </li>
+              <li class="menu_link">
+                <a href="" target="_blank">Send message</a>
+              </li>
+            </ul>
+            <button class="btn" id="btn-get">Присоединиться</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="shop_block">
+        <div class="container">
+          <div id="shop" class="cards_block" data-type="bundle"></div>
+          <div
+            id="sparksSong"
+            class="cards_block"
+            data-type="sparks-song"
+          ></div>
+          <div id="shoes" class="cards_block" data-type="shoes"></div>
+          <div id="glider" class="cards_block" data-type="glider"></div>
+          <div id="backpack" class="cards_block" data-type="backpack"></div>
+          <div id="backpack" class="cards_block" data-type="backpack"></div>
+        </div>
+      </div>
+
+      <div class="move_block">
+        <div class="container">
+          <h3>Homework 1 (part 2)</h3>
+          <div class="inner_move_block">
+            <div class="parent_block">
+              <div class="child_block"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stopwatch">
+        <div class="container">
+          <h3>Homework 2</h3>
+          <div class="time">
+            <div class="time_block">
+              <div class="interval" id="seconds">0</div>
+            </div>
+          </div>
+          <div class="time_buttons">
+            <button class="btn" id="start">Start</button>
+            <button class="btn" id="stop">Stop</button>
+            <button class="btn" id="reset">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="characters">
+        <div class="container">
+          <div class="characters-list"></div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div class="container">
+          <a href="https://www.instagram.com/nurdinbuy/" target="_blank">
+            <div class="inner_footer">
+              <h2>Made by NurDinBuy</h2>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="itemModal" class="modal2">
+      <div class="modal-content2 large">
+        <span class="close">&times;</span>
+
+        <div class="modal-header">
+          <img id="itemImage" src="" alt="item" />
+          <div>
+            <h2 id="itemName"></h2>
+            <span id="itemRarity"></span>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <p id="itemDescription"></p>
+
+          <div class="info-block">
+            <p><b>Цена:</b> <span id="itemPrice"></span> V-Bucks</p>
+            <p><b>Дата выхода:</b> <span id="itemRelease"></span></p>
+            <p><b>Последний раз в магазине:</b> <span id="itemLast"></span></p>
+            <p><b>Появлений в магазине:</b> <span id="itemCount"></span></p>
+            <p><b>Глава/Сезон:</b> <span id="itemIntro"></span></p>
+            <p><b>СЭТ:</b> <span id="itemSet"></span></p>
+          </div>
+
+          <div class="tags">
+            <h3>Теги:</h3>
+            <ul id="itemTags"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal">
+      <div class="modal_dialog">
+        <div class="modal_content">
+          <form action="#">
+            <div class="modal_close">&#10006;</div>
+            <div class="modal_title">Get Ready to Battle!</div>
+            <label>
+              <input
+                required
+                placeholder="Your Login"
+                name="name"
+                type="text"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Your password"
+                name="phone"
+                type="password"
+                class="modal_input"
+              />
+            </label>
+            <button class="btn btn_dark btn_min">Join Now!</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div id="loader">
+      <img
+        src="https://img1.picmix.com/output/stamp/thumb/9/1/6/1/2541619_71d47.gif"
+        alt="Loading..."
+      />
+    </div>
+  </body>
+  <script src="../js/skins.js"></script>
+  <script src="../js/modal.js"></script>
+</html>

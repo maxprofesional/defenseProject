@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Карта</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/core.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/map.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <div class="container">
+          <div class="inner_header">
+            <a href="../index.html" class="logo">
+              <div class="logotype">
+                <img src="/img/logo.webp" alt="Fortnite Demo Logo" />
+              </div>
+            </a>
+            <ul class="menu">
+              <li class="menu_link">
+                <a href="../pages/skins.html">Скины</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/lessons.html">Оружия</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/map.html">Карта</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/news.html">Новости</a>
+              </li>
+              <li class="menu_link">
+                <a href="" target="_blank">Send message</a>
+              </li>
+            </ul>
+            <button class="btn" id="btn-get">Присоединиться</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="opisanie">
+      <div class="container">
+        <h1 class="titleMap">Карта 2 сезона 6 главы</h1>
+        <p class="descriptionMap">
+          2 сезон 6 главы представил новые локации на западе — Криминоград, Рай
+          разбойников, Шикарные шахты, Лунное логово. Над локациями парят
+          огромные облака, чем объясняется круг на карт
+        </p>
+      </div>
+    </div>
+    <div class="map">
+      <div class="container">
+        <div
+          id="map-container"
+          style="position: relative; width: 100%; max-width: 1700px"
+        >
+          <img
+            src="https://media.fortniteapi.io/images/map.png"
+            id="map"
+            style="width: 100%; display: block"
+          />
+        </div>
+        <div id="map-container"></div>
+        <div id="poi-popup" class="poi-popup hidden">
+          <h5 id="popup-title"></h5>
+          <p id="popup-description"></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="oldMap"></div>
+
+    <div id="mapModal" class="modalMap">
+      <span class="modalMap_close">&times;</span>
+      <img class="modalMap_content" id="modalMapImg" />
+      <div id="modalMapCaption" class="modalMap_caption"></div>
+    </div>
+
+    <div class="modal">
+      <div class="modal_dialog">
+        <div class="modal_content">
+          <form action="#">
+            <div class="modal_close">&#10006;</div>
+            <div class="modal_title">Get Ready to Battle!</div>
+            <label>
+              <input
+                required
+                placeholder="Your Login"
+                name="name"
+                type="text"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Your password"
+                name="phone"
+                type="password"
+                class="modal_input"
+              />
+            </label>
+            <button class="btn btn_dark btn_min">Join Now!</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="../js/map.js"></script>
+  <script src="../js/modal.js"></script>
+</html>

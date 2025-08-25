@@ -1,0 +1,9 @@
+hr {
+  width: 100%;
+}
+ul {
+  margin-bottom: 0;
+}
+.showcase-carousel {
+  z-index: 2000;
+}

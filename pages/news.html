@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Новости</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/core.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/news.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <div class="container">
+          <div class="inner_header">
+            <a href="../index.html" class="logo">
+              <div class="logotype">
+                <img src="/img/logo.webp" alt="Fortnite Demo Logo" />
+              </div>
+            </a>
+            <ul class="menu">
+              <li class="menu_link">
+                <a href="../pages/skins.html">Скины</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/lessons.html">Оружия</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/map.html">Карта</a>
+              </li>
+              <li class="menu_link">
+                <a href="../pages/news.html">Новости</a>
+              </li>
+              <li class="menu_link">
+                <a href="" target="_blank">Send message</a>
+              </li>
+            </ul>
+            <button class="btn" id="btn-get">Присоединиться</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="news-container"></div>
+    </div>
+
+    <div class="modal">
+      <div class="modal_dialog">
+        <div class="modal_content">
+          <form action="#">
+            <div class="modal_close">&#10006;</div>
+            <div class="modal_title">Get Ready to Battle!</div>
+            <label>
+              <input
+                required
+                placeholder="Your Login"
+                name="name"
+                type="text"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Your password"
+                name="phone"
+                type="password"
+                class="modal_input"
+              />
+            </label>
+            <button class="btn btn_dark btn_min">Join Now!</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="../js/news.js"></script>
+  <script src="../js/modal.js"></script>
+</html>

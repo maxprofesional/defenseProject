@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Java Script</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/core.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="libs/gsap/gsap.min.js" defer></script>
+    <script src="libs/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="libs/gsap/ScrollSmoother.min.js" defer></script>
+
+    <script src="js/parallax.js" defer></script>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="content">
+        <div class="header">
+          <div class="container">
+            <div class="inner_header">
+              <a href="index.html" class="logo">
+                <div class="logotype">
+                  <img src="img/logo.webp" alt="Fortnite Demo Logo" />
+                </div>
+              </a>
+              <ul class="menu">
+                <li class="menu_link">
+                  <a href="pages/skins.html">Скины</a>
+                </li>
+                <li class="menu_link">
+                  <a href="pages/lessons.html">Оружия</a>
+                </li>
+                <li class="menu_link">
+                  <a href="pages/map.html">Карты</a>
+                </li>
+                <li class="menu_link">
+                  <a href="../pages/news.html">Новости</a>
+                </li>
+                <li class="menu_link">
+                  <a href="" target="_blank">Send message</a>
+                </li>
+              </ul>
+              <button class="btn" id="btn-get">Присоединиться</button>
+            </div>
+          </div>
+        </div>
+        <div class="parallax_block">
+          <header class="parallax-header">
+            <div class="layers">
+              <div class="layer__header">
+                <div class="layers__caption">Battle Royale Awaits</div>
+                <div class="layers__title">Fairy Forest</div>
+              </div>
+              <div
+                class="layer layers__base"
+                style="background-image: url(img/layer-base.png)"
+              ></div>
+              <div
+                class="layer layers__middle"
+                style="background-image: url(img/layer-middle.png)"
+              ></div>
+              <div
+                class="layer layers__front"
+                style="background-image: url(img/layer-front.png)"
+              ></div>
+            </div>
+          </header>
+
+          <article
+            class="parallax-article"
+            style="background-image: url(img/dungeon.jpg)"
+          >
+            <div class="parallax-article__content">
+              <h2 class="parallax-article__header">соревнованиях Г6С4</h2>
+              <p class="parallax-article__paragraph">
+                Помните: предательство — лишь способ выживания. Откройте для
+                себя сотни новых авторских игр уже сегодня.
+              </p>
+            </div>
+            <div class="copy"></div>
+          </article>
+        </div>
+
+        <div class="container">
+          <div class="events-container"></div>
+        </div>
+
+        <div class="footer">
+          <div class="container">
+            <a href="https://www.instagram.com/nurdinbuy/" target="_blank">
+              <div class="inner_footer">
+                <h2>Made by NurDinBuy</h2>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal">
+      <div class="modal_dialog">
+        <div class="modal_content">
+          <form action="#">
+            <div class="modal_close">&#10006;</div>
+            <div class="modal_title">Get Ready to Battle!</div>
+            <label>
+              <input
+                required
+                placeholder="Your Login"
+                name="name"
+                type="text"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Your password"
+                name="phone"
+                type="password"
+                class="modal_input"
+              />
+            </label>
+            <button class="btn btn_dark btn_min">Join Now!</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="js/main.js" defer></script>
+  <script src="js/modal.js" defer></script>
+</html>
